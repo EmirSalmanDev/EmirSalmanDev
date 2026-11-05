@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">📚 Currently: Expanding my Full-Stack skills with DevOps practices.<br>  🌱 Learning: Deepening my knowledge in Machine Learning & AI pipelines.<br>  🎯 Goal: Bridging the gap between Software Engineering and AI as an MLOps Engineer.<br>  📫 Contact: emirsalman.info@gmail.com</p>
+<p align="left">📚 Currently: Expanding my Full-Stack skills with DevOps practices.<br>  🌱 Learning: Deepening my knowledge in Machine Learning & AI pipelines.<br>  📫 Contact: emirsalman.info@gmail.com</p>
 
 ###
 
